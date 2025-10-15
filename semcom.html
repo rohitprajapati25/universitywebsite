@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Program1</title>
+    <style>
+        #nav{
+            background-color: beige;
+        }
+        img{
+            height: 2em;
+            width: 2em;
+        }
+        #nav #menu{
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        #page1{
+            width: 100vw;
+            background-color: rgb(17, 16, 16);
+            display: flex;
+            align-items: center;
+            justify-content: space-evenly;
+        }
+         #left{
+            height: 90%;
+            width: 20%;
+            color: red;
+            background-color: wheat;
+            display: flex;
+            align-items: center;
+            justify-content: space-evenly;
+            flex-direction: column;
+            padding: 5% 0% 5% 0%;
+            margin: 6% 0% 5% 0%;
+        }
+        #left a{
+            margin-top: 10%;
+        }
+        #right{
+            width: 60%;
+            color: rgb(14, 13, 13);
+            background-color: wheat;
+        }
+        @media (max-width: 700px) {
+            #main {
+                height: 100vh;
+            }
+            #page1 {
+                flex-direction: column;
+                height: 80%;
+            }
+            #left {
+                width: 100%;
+                height: 20%;
+                margin: 0;
+                padding: 2% 0;
+            }
+            #right {
+                width: 100%;
+                height: 70%;
+                margin-top: 4%;
+            }
+            #left a {
+                margin-top: 1%;
+            }
+            img {
+                height: 2em;
+                width: 2em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div id="main">
+               <div id="head" style="display: flex;align-items: center;justify-content: space-between; ">
+                    <img src="./img/semcom.png" alt="" srcset="">
+         <h1 style="margin-right:50%;">SEMCOM</h1>
+               </div>
+        <div id="nav">
+           <div id="menu">
+                <h4><a href="home.html">HOME</a></h4>
+            <h4><a href="istar.html">ISTAR</a></h4>
+            <h4><a href="semcom.html">SEMCOM</a></h4>
+            <h4><a href="mbit.html">MBIT</a></h4>
+            <h4><a href="adit.html">ADIT</a></h4>
+            </div>
+        </div>
+        <div id="page1">
+             <div id="left">
+                <a href="./depatments/mca.html" target="semcom">MCA</a>
+                <a href="./depatments/mscit.html" target="semcom">MSC IT</a>
+                <a href="./depatments/msc.html" target="semcom">MSC</a>
+                <a href="./depatments/msccs.html" target="semcom">MSC CS</a>
+                <a href="./depatments/bcom.html" target="semcom">BCOM</a>
+            </div>
+            <div id="right">
+                <iframe name="semcom" style="width: 100%;padding: 15% 0% 10% 0%;"></iframe>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

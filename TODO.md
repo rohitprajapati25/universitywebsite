@@ -1,0 +1,7 @@
+- [x] Swap positions of ADIT and MBIT in nav menu in index.html
+- [x] Swap positions of ADIT and MBIT in nav menu in adit.html
+- [x] Swap positions of ADIT and MBIT in nav menu in istar.html
+- [x] Swap positions of ADIT and MBIT in nav menu in mbit.html
+- [x] Swap positions of ADIT and MBIT in nav menu in semcom.html
+- [x] Test the changes by opening one file
+- [x] Update mbit.html with adaptive layout and responsive design

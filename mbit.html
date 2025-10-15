@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Responsive Menu</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" />
+  <style>
+      #head {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 10px 20px;
+    }
+    #head h1{
+       width: 90vw;
+    }
+    img {
+      height: 50px;
+      width: 50px;
+    }
+    #nav {
+      background-color: beige;
+      padding: 10px 20px;
+      position: relative;
+    }
+    #menu-icon {
+      display: none;
+      font-size: 24px;
+      cursor: pointer;
+    }
+    #menu {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+    }
+    #page1 {
+      height: 500px;
+      width: 100%;
+      background-color: rgb(17, 16, 16);
+      display: flex;
+      align-items: center;
+      justify-content: space-evenly;
+      flex-wrap: wrap;
+    }
+    #left {
+      height: 90%;
+      width: 20%;
+      background-color: wheat;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-evenly;
+      align-items: center;
+    }
+    #left a {
+      font-weight: bold;
+    }
+    #right {
+      height: 90%;
+      width: 60%;
+      background-color: wheat;
+    }
+    #right iframe {
+      width: 100%;
+      height: 100%;
+    }   
+    @media (max-width: 700px) {
+      #page1 {
+        flex-direction: column;
+        height: auto;
+      }
+      #left {
+        width: 100%;
+        height: auto;
+        margin: 0;
+        padding: 10px 0;
+        flex-direction: row;
+        justify-content: space-around;
+      }
+      #right {
+        width: 100%;
+        height: 400px;
+        margin-top: 20px;
+      }
+      img {
+        height: 40px;
+        width: 40px;
+      }
+      #head h1 {
+        font-size: 24px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div id="main">
+    <div id="head" style="display: flex;align-items: center; gap: 100px; ">
+      <img src="./img/mbit.png" alt="Logo" />
+      <center><h1>MBIT</h1></center>
+    </div>
+    <div id="nav">
+      <i id="menu-icon" class="fa fa-bars" onclick="toggleMenu()"></i>
+      <div id="menu">
+        <a href="index.html">HOME</a>
+        <a href="istar.html">ISTAR</a>
+        <a href="semcom.html">SEMCOM</a>
+        <a href="mbit.html">MBIT</a>
+        <a href="adit.html">ADIT</a>
+      </div>
+    </div>
+    <div id="page1">
+      <div id="left">
+        <a href="depatments/mca.html" target="mbit">MCA</a>
+        <a href="depatments/mscit.html" target="mbit">MSC IT</a>
+        <a href="depatments/msc.html" target="mbit">MSC</a>
+      </div>
+      <div id="right">
+        <iframe name="mbit"></iframe>
+      </div>
+    </div>
+  </div>
+  <script>
+    function toggleMenu() {
+      const menu = document.getElementById('menu');
+      menu.classList.toggle('show');
+    }
+  </script>
+</body>
+</html>

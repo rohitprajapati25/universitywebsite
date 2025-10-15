@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Program1</title>
+    <style>
+        #nav{gap:5rem;background-color:beige;padding:1rem;}
+        img{height:2rem;width:2rem;}
+        #nav #menu{display:flex;align-items:center;gap:1rem;}
+        #page1{height:50vh;width:90vw;background-color:rgb(17,16,16);display:flex;align-items:center;justify-content:space-evenly;}
+        #left{height:90%;width:20%;color:red;background-color:wheat;display:flex;align-items:center;justify-content:space-evenly;flex-direction:column;}
+        #right{height:90%;width:60%;color:rgb(14,13,13);background-color:wheat;}
+        @media(max-width:700px){#page1{flex-direction:column;height:auto;width:100vw;min-height:60vh;}#left{width:100%;height:30vh;flex-direction:row;justify-content:space-around;}#right{width:100%;height:50vh;margin-top:2rem;}#nav #menu{flex-direction:column;gap:0.5rem;}}
+    </style>
+</head>
+<body>
+    <div id="main"><div id="head" style="display:flex;align-items:center;justify-content:space-between;margin-right:50%;padding:1rem;"><img src="./img/ADIT.jpg" alt=""><h1>ADIT</h1></div><div id="nav"><div id="menu"><h4><a href="index.html">HOME</a></h4><h4><a href="istar.html">ISTAR</a></h4><h4><a href="semcom.html">SEMCOM</a></h4><h4><a href="mbit.html">MBIT</a></h4><h4><a href="adit.html">ADIT</a></h4></div></div><div id="page1"><div id="left"><a href="./depatments/mca.html" target="adit">MCA</a><a href="./depatments/mscit.html" target="adit">MSC IT</a><a href="./depatments/msccs.html" target="adit">MSC CS</a><a href="./depatments/bcom.html" target="adit">BCOM</a><a href="./depatments/mcom.html" target="adit">MCOM</a><a href="./depatments/llb.html" target="adit">LLB</a></div><div id="right"><iframe name="adit" style="height:90%;width:100%;"></iframe></div></div></div>
+</body>
+</html>

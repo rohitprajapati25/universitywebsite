@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<!-- saved from url=(0031)http://127.0.0.1:5500/mbit.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Program1</title>
+    <link rel="stylesheet" href="./Program1_files/font-awesome.min.css">
+    <style>
+       
+        #nav{
+           
+            gap: 100px;
+            background-color: beige;
+        }
+       
+        img{
+            height: 50px;
+            width:  50px;
+
+        }
+        #nav #menu{
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        #page1{
+            height: 500px;
+            width: 1330px;
+            background-color: rgb(17, 16, 16);
+            display: flex;
+            align-items: center;
+            justify-content: space-evenly;
+        }
+         #left{
+            height: 90%;
+            width: 20%;
+            color: red;
+            background-color: wheat;
+            display: flex;
+            align-items: center;
+            justify-content: space-evenly;
+            flex-direction: column;
+        }
+        #right{
+            height: 90%;
+            width: 60%;
+            color: rgb(14, 13, 13);
+            background-color: wheat;
+        }
+      
+        @media(orientation: portrait) {
+            html,body{
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+            }
+            img{
+                height: 100px;
+                width: 100px;
+            }
+           
+            #menu{
+                height: 80px;
+                z-index: 10;
+            }
+      
+          
+            #main{
+                height: 100vh;
+                width: 100vw;
+            }
+            
+            
+            
+            #page1{
+                 height: 100vh;
+            width: 100vw;
+            background-color: rgb(17, 16, 16);
+            }
+            #left{
+            height: 90%;
+            width: 320px;
+            color: red;
+            background-color: wheat;
+             display: flex;
+            align-items: center;
+            justify-content: space-evenly;
+           
+        }
+        #right{
+            position: absolute;
+            margin-top: 1250px;
+            height: 90%;
+            width: 60%;
+            color: rgb(14, 13, 13);
+            background-color: wheat;
+          
+        }
+        /* #nav #menu i{
+           transform: translateX(0);
+           z-index: 10;
+        } */
+        #nav #menu a{
+            display: none;
+        }
+        }
+        
+    </style>
+</head>
+<body>
+    
+    
+    <div id="main">
+        
+               <div id="head" style="display: flex;align-items: center; justify-content: space-between;margin-right: 500px;">
+                    <img src="./Program1_files/mbit.png" alt="" srcset="">
+         <h1>The CVM University</h1>
+               </div>
+        <div id="nav">
+    
+           <div id="menu">
+            <i class="fa fa-bars" style="transform: translateX(-100px);"></i>
+            
+                <h4><a href="http://127.0.0.1:5500/home.html">HOME</a></h4>
+
+            <h4><a href="http://127.0.0.1:5500/istar.html">ISTAR</a></h4>
+            <h4><a href="http://127.0.0.1:5500/semcom.html">SEMCOM</a></h4>
+            <h4><a href="http://127.0.0.1:5500/adit.html">ADIT</a></h4>
+            <h4><a href="http://127.0.0.1:5500/mbit.html">MBIT</a></h4>
+            </div>
+        </div>
+        <div id="page1">
+             <div id="left">
+                <a href="http://127.0.0.1:5500/depatments/mca.html" target="mbit">MCA</a>
+                <a href="http://127.0.0.1:5500/depatments/mscit.html" target="mbit">MSC IT</a>
+                <a href="http://127.0.0.1:5500/depatments/msc.html" target="mbit">MSC</a>
+            </div>
+            <div id="right">
+                <iframe name="mbit" style="width: 100%;height: 100%;" src="./Program1_files/saved_resource.html"></iframe>
+
+            </div>
+        </div>
+    </div>
+    
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+
+</body></html>
